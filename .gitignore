@@ -1,0 +1,18 @@
+# R files
+.Rhistory
+.RData
+.Rproj.user/
+
+# Data files (large files shouldn't be committed)
+*.rds
+*.rda
+*.csv
+*.tsv
+*.xlsx
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE files
+*.Rproj
